@@ -8,6 +8,8 @@
 
 外部ライブラリは `ESP32Servo` のみで、HTML/JavaScript はすべてスケッチ内に埋め込まれているため、ESP32 単体で動作します。
 
+<img width="603" height="667" alt="IMG_2644" src="https://github.com/user-attachments/assets/0b25d459-a267-4f74-83c4-7b7b7cde908f" />
+
 <img width="603" height="729" alt="IMG_2643" src="https://github.com/user-attachments/assets/deb91ed7-4789-4357-a700-99ddc348645b" />
 
 
