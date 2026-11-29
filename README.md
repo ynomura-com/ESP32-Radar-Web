@@ -16,13 +16,13 @@
 |VCC|5V(VIN)||
 |GND|GND||
 |TRIG|GPIO5||
-|ECHO|GPIO19|ECHO は5V出力なので、ESP32保護のため 1kΩと2kΩで分圧してください<br>（ECHO → 1kΩ → GPIO19 → 2kΩ → GND）<br>HC-SR04P の場合は3.3Vなので分圧は不要|
+|ECHO|GPIO19|ECHO は5V出力なので、ESP32保護のため 1kΩと2kΩで分圧してください|
 ```
       ECHO --[1kΩ]--+--[2kΩ]-- GND
                     |
                   GPIO19
 ```
-
+### HC-SR04P の場合は3.3Vなので分圧は不要です。
 
 ## 手順
 
